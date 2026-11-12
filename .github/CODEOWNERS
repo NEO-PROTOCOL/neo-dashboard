@@ -1,7 +1,2 @@
-# Gate 1 baseline ownership (temporary until team matrix is finalized)
-/src/ @neomello
-/scripts/ @neomello
-/neo-routes.js @neomello
-/ai-routes.js @neomello
-/automation-routes.js @neomello
-* @neomello
+# Baseline ownership until the team matrix is finalized.
+* @nsf-ctory
